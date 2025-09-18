@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+// Function to check if a number is even
+int isEven(int n) {
+    if (n % 2 == 0)
+        return 1;   // Even হলে 1 return করবে
+    else
+        return 0;   // Odd হলে 0 return করবে
+}
+
+int main() {
+    int n;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    if (isEven(n)) {
+        printf("Number is Even\n");
+    } else {
+        printf("Number is Odd\n");
+    }
+
+    return 0;
+}
